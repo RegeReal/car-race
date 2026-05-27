@@ -1,0 +1,10 @@
+Element: keydown event
+https://developer.mozilla.org/en-US/docs/Web/API/Element/keydown_event
+
+CanvasRenderingContext2D: rotate() method
+https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/rotate
+CanvasRenderingContext2D: translate() method
+https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/translate
+
+AI:
+A probléma az, hogy a Math.cos() és Math.sin() radiánban várja az értéket, te pedig fokban (carAngle) adod meg.
